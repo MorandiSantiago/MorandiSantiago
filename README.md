@@ -28,9 +28,9 @@ Diseño y desarrollo de dos aplicaciones conectadas mediante Google Sheets y App
 | [CRM y Sistema de Gestión](https://github.com/MorandiSantiago/crm-sistema-gestion-google-workspace) | Análisis funcional, desarrollo de aplicaciones, automatización y reglas de negocio. Demo con datos ficticios. |
 | [SAP + Codex + VSP/ADT](https://github.com/MorandiSantiago/sap-codex-vsp-adt-poc) | Configuración y validación de una integración de IA con SAP ABAP, lectura y escritura restringida en un entorno de prueba. |
 | [Google Workspace + Codex + MCP](https://github.com/MorandiSantiago/google-workspace-codex-mcp-poc) | Integración mediante OAuth 2.0 y APIs, validación de accesos a Sheets y Apps Script con un servidor MCP de terceros. |
-| [Automatización de correos personalizados](https://github.com/MorandiSantiago/Autimatizacion-de-Postulaciones) | Automatización con Apps Script, simulación, prevención de duplicados y pruebas locales. |
+| Automatización de correos personalizados (repositorio privado temporalmente) | Automatización con Apps Script, simulación, prevención de duplicados y pruebas locales. |
 | [Análisis de datos NBA](https://github.com/MorandiSantiago/PI) | Proyecto colaborativo de formación con Python, Pandas, Firestore y Power BI. |
-| [Catálogo y administración de productos](https://github.com/MorandiSantiago/PROYECTOFINAL) | Demo académica PHP, MariaDB y Docker con autenticación, roles, CRUD y pruebas HTTP. |
+| [Catálogo y administración de productos](https://github.com/MorandiSantiago/product-management-php-mariadb) | Demo académica PHP, MariaDB y Docker con autenticación, roles, CRUD y pruebas HTTP. |
 
 También realicé una prueba de concepto de integración con OpenProject mediante MCP, cuya documentación permanece privada. Las integraciones de IA se presentan como pruebas de concepto, no como productos desplegados en producción ni servidores MCP de desarrollo propio.
 
