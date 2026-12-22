@@ -2,7 +2,7 @@
 
 **Ingeniero Industrial | Integración de sistemas, automatización y mejora de procesos**
 
-Soy Ingeniero Industrial egresado de la UTN en abril de 2026. Mi experiencia combina análisis y mejora de procesos, desarrollo de soluciones empresariales, configuración funcional de sistemas e integración de tecnologías. Desarrollo proyectos propios de automatización e IA local orientados a problemas concretos de negocio. Trabajé como consultor tecnológico en ITmind entre abril y noviembre de 2026.
+Soy Ingeniero Industrial egresado de la UTN. Mi experiencia combina análisis y mejora de procesos, desarrollo de soluciones empresariales, configuración funcional de sistemas e integración de tecnologías. Desarrollo proyectos propios de automatización e IA local orientados a problemas concretos de negocio. Trabajé como consultor tecnológico en ITmind entre abril y noviembre de 2026.
 
 Busco oportunidades en integración de sistemas, automatización, IA aplicada, análisis de datos y mejora de procesos. Cuento con disponibilidad inmediata y para relocalización.
 
